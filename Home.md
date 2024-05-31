@@ -16,19 +16,17 @@
 </tr>
 
     <!-- SEGUNDA LINHA -->
-<tr>
-     <td>07:10-07:55</td>
+</tr>
      <td>Português</td>
      <td>Matemática</td>
      <td>Matemática</td>
      <td>Ciências</td>
-     <td>Historia</td>
+     1. 1. <td>Historia</td>
      <td>E. orientada</td>
 </tr>
 
     <!-- TERCEIRA LINHA -->
 <tr>
-     <td>07:55-08:40</td>
      <td>Ed. física</td>
      <td>Historia</td>
      <td>Geografia</td>
@@ -39,7 +37,6 @@
 
     <!-- QUARTA LINHA -->
 <tr>
-     <td>08:40-09:25</td>
      <td>Historia</td>
      <td>Inglês</td>
      <td>Português</td>
@@ -50,7 +47,6 @@
  
     <!-- QUINTA LINHA -->
 <tr>
-    <td>09:25-09:45</td>
     <td>--</td>
     <td>--</td>
     <td>--</td>
@@ -58,8 +54,7 @@
     <td>--</td>
     <td>--</td>
     <!-- SEXTA LINHA -->
-<tr>
-     <td>09:45-10:30</td>    
+<tr>  
      <td>Historia</td>
      <td>Geografia</td>
      <td>Ed. física</td>
@@ -70,7 +65,6 @@
 
      <!-- SETIMA LINHA -->
 <tr>
-     <td>10:30-11:15</td>
      <td>Português</td>
      <td>Matemática</td>
      <td>Historia</td>
@@ -81,7 +75,6 @@
  
      <!-- OITAVA LINHA -->
 <tr>
-     <td>11:15-12:00</td>
      <td> Matemática</td>
      <td>Ciências</td>
      <td>Inglês</td>
