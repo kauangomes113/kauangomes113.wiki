@@ -52,13 +52,4 @@
      <td>Matemática</td>
 </tr>
 
-     <!-- SETIMA LINHA -->
-<tr>
-     <td>Português</td>
-     <td>Matemática</td>
-     <td>Historia</td>
-     <td>E. matemática</td>
-     <td>Ciências</td>
-     <td>Geografia</td>
-</tr>
- 
+   
