@@ -7,22 +7,11 @@
 <table>
 <!-- PRIMEIRA LINHA -->
 <tr class="linha"><b>
-     <td>Horário</td>
      <td>Segunda</td>
      <td>Terça</td>
      <td>Quarta</td>
      <td>Quinta</td>
      <td>Sexta</td>
-</tr>
-
-    <!-- SEGUNDA LINHA -->
-</tr>
-     <td>Português</td>
-     <td>Matemática</td>
-     <td>Matemática</td>
-     <td>Ciências</td>
-     1. 1. <td>Historia</td>
-     <td>E. orientada</td>
 </tr>
 
     <!-- TERCEIRA LINHA -->
