@@ -74,7 +74,7 @@
 </tr>
  
      <!-- OITAVA LINHA -->
-<tr>
+<tr> 
      <td> Matemática</td>
      <td>Ciências</td>
      <td>Inglês</td>
