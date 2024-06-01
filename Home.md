@@ -62,10 +62,3 @@
      <td>Geografia</td>
 </tr>
  
-     <!-- OITAVA LINHA -->
-<tr> 
-     <td> Matemática</td>
-     <td>Ciências</td>
-     <td>Inglês</td>
-     <td>Português</td>
-     <td>Geografia</td>
